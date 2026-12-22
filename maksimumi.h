@@ -1,4 +1,4 @@
-// TODO: Fatlum
+
 // Gjen dhe shfaq noten me te larte.
 void shfaqMaksimumin(int notat[], int n) {
     if (n == 0) {
